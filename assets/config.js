@@ -8,6 +8,9 @@
  */
 window.IMMO_EVALS_CONFIG = {
   serviceId: "bien-evaluator",
-  apiBase: "https://api.luongnv.com",
+  // meta-app on LGram, Tailscale-only bind (2026-12-26). Works from any
+  // tailnet device; off-tailnet visitors get the graceful "service
+  // unavailable" error path in evaluate.js.
+  apiBase: "http://100.91.144.28:8000",
   pagesBaseUrl: "https://luongnv.com/immo-evals",
 };
